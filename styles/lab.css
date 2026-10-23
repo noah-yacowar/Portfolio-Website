@@ -324,3 +324,15 @@ body {
     min-width: 3.2em;
     text-align: center;
 }
+
+/* Inline "Watch here" link in a project description */
+.blurb .watch {
+    font-family: var(--mono);
+    font-size: 0.85em;
+    font-weight: 500;
+    color: var(--orange);
+    text-decoration: none;
+    border-bottom: 1.5px solid var(--orange);
+    white-space: nowrap;
+}
+.blurb .watch:hover { color: var(--ink); border-color: var(--ink); }

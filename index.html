@@ -209,6 +209,7 @@
                 <ul class="highlights">
                     <li>Incremental P controller with load-cell force feedback, driving voice coil actuators to precise target loads</li>
                     <li>Motor calibration routine mapping current to force output, minimizing overshoot and force-moment crosstalk</li>
+                    <li>Multithreaded control loops, one for each pair of motors, for force and moment control</li>
                 </ul>
                 <div class="meta">
                     <div class="tags"><span>Python</span><span>Controls</span><span>Force Sensing</span><span>Actuators</span></div>
@@ -220,13 +221,42 @@
         <article class="project">
             <div class="project-head">
                 <span class="index">04</span>
+                <h2>Zombies! (in space) <span class="sub">- Ubisoft NEXT</span></h2>
+            </div>
+            <figure class="plate">
+                <a href="img/ubisoft-next.jpg" target="_blank" rel="noopener">
+                    <img src="img/ubisoft-next.jpg" alt="Zombies! (in space) gameplay">
+                </a>
+                <figcaption>Fig. 04 - Round 1</figcaption>
+            </figure>
+            <div class="project-body">
+                <p class="blurb">Made &ldquo;Zombies! (in space)&rdquo;, a first-person 3D shooter for the Ubisoft NEXT competition, written with low-level graphics code. <a class="watch" href="https://www.youtube.com/watch?v=wuM25feewsA" target="_blank" rel="noopener">Watch here &rarr;</a></p>
+                <ul class="highlights">
+                    <li>3D render pipeline that turns the 3D scene into the line and triangle draw calls on screen</li>
+                    <li>Custom camera system that can be moved around the 3D scene</li>
+                    <li>Lighting system for shading the 3D geometry</li>
+                    <li>Physics system for player and enemy movement and collisions</li>
+                    <li>Scene-based architecture, like a small game engine: each world is a scene object, you add things to it, and everything in the active scene updates each frame</li>
+                    <li>Weeping Angel enemies: they freeze while you're looking at them and close in when you look away</li>
+                    <li>Custom UI engine: UI elements are defined, parented to each other, and added to a UI scene</li>
+                </ul>
+                <div class="meta">
+                    <div class="tags"><span>C++</span><span>3D Graphics</span><span>Game Engine</span><span>Physics</span></div>
+                </div>
+            </div>
+        </article>
+
+        <!-- 05 -->
+        <article class="project">
+            <div class="project-head">
+                <span class="index">05</span>
                 <h2>AI-MU <span class="sub">- Wearable mocap</span></h2>
             </div>
             <figure class="plate">
                 <a href="img/port5.png" target="_blank" rel="noopener">
                     <img src="img/port5.png" alt="AI-MU Motion Capture">
                 </a>
-                <figcaption>Fig. 04 - ESP8266 IMU trackers, live in Unity</figcaption>
+                <figcaption>Fig. 05 - ESP8266 IMU trackers, live in Unity</figcaption>
             </figure>
             <div class="project-body">
                 <p class="blurb">Modular, wearable real-time motion capture built from custom IMU trackers, with live visualization in Unity.</p>
@@ -244,17 +274,17 @@
             </div>
         </article>
 
-        <!-- 05 -->
+        <!-- 06 -->
         <article class="project">
             <div class="project-head">
-                <span class="index">05</span>
+                <span class="index">06</span>
                 <h2>Multiplayer Horror Game</h2>
             </div>
             <figure class="plate">
                 <a href="img/port4.png" target="_blank" rel="noopener">
                     <img src="img/port4.png" alt="Multiplayer Horror Game">
                 </a>
-                <figcaption>Fig. 05 - Co-op session in progress</figcaption>
+                <figcaption>Fig. 06 - Co-op session in progress</figcaption>
             </figure>
             <div class="project-body">
                 <p class="blurb">Online co-op horror game built on a server-authoritative network model with built-in matchmaking.</p>
@@ -271,17 +301,17 @@
             </div>
         </article>
 
-        <!-- 06 -->
+        <!-- 07 -->
         <article class="project">
             <div class="project-head">
-                <span class="index">06</span>
+                <span class="index">07</span>
                 <h2>Pong AI</h2>
             </div>
             <figure class="plate">
                 <a href="img/port3.jpg" target="_blank" rel="noopener">
                     <img src="img/port3.jpg" alt="Pong AI">
                 </a>
-                <figcaption>Fig. 06 - Trained agent vs. opponent</figcaption>
+                <figcaption>Fig. 07 - Trained agent vs. opponent</figcaption>
             </figure>
             <div class="project-body">
                 <p class="blurb">An AI that teaches itself to play Pong, trained with NEAT.</p>
@@ -296,17 +326,17 @@
             </div>
         </article>
 
-        <!-- 07 -->
+        <!-- 08 -->
         <article class="project">
             <div class="project-head">
-                <span class="index">07</span>
+                <span class="index">08</span>
                 <h2>Guitar-Playing Robot</h2>
             </div>
             <figure class="plate">
                 <a href="img/port2.JPG" target="_blank" rel="noopener">
                     <img src="img/port2.JPG" alt="Guitar-playing robot">
                 </a>
-                <figcaption>Fig. 07 - Mechatronic strummer assembly</figcaption>
+                <figcaption>Fig. 08 - Mechatronic strummer assembly</figcaption>
             </figure>
             <div class="project-body">
                 <p class="blurb">A mechatronic robot that plays guitar by itself. It reads colour-coded paper slides that encode notes and whole songs, then plays them back in real time.</p>
@@ -322,17 +352,17 @@
             </div>
         </article>
 
-        <!-- 08 -->
+        <!-- 09 -->
         <article class="project">
             <div class="project-head">
-                <span class="index">08</span>
+                <span class="index">09</span>
                 <h2>Unity Horror FPS</h2>
             </div>
             <figure class="plate">
                 <a href="img/port1.PNG" target="_blank" rel="noopener">
                     <img src="img/port1.PNG" alt="Unity Horror FPS">
                 </a>
-                <figcaption>Fig. 08 - In-game atmosphere and lighting</figcaption>
+                <figcaption>Fig. 09 - In-game atmosphere and lighting</figcaption>
             </figure>
             <div class="project-body">
                 <p class="blurb">First-person horror shooter built in Unity, with procedurally generated maps and an enemy that hunts the player.</p>

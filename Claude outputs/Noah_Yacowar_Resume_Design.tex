@@ -1,0 +1,100 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,left=10.5mm,right=10.5mm,top=33.75pt,bottom=1mm]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\pdfmapfile{+fontawesome5.map}\pdfmapfile{+cm-super-minimal-t1.map}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\raggedbottom
+\definecolor{linkblue}{HTML}{003399}
+\newcommand{\VSA}{6pt}
+
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\vspace{-12.5pt}\rule{\textwidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{6pt}{3.8pt}
+
+\newenvironment{bullets}{\begin{itemize}[leftmargin=14.45pt,labelsep=5pt,itemsep=2.0pt,parsep=0pt,topsep=3.7pt,partopsep=0pt,label=$\bullet$]}{\end{itemize}}
+\newcommand{\job}[3]{\vspace{3.3pt}\textbf{#1}\hfill #2\\#3\par}
+\newcommand{\proj}[2]{\textbf{#1}\hfill #2\par}
+
+\begin{document}
+\begin{center}
+{\Huge Noah Yacowar}\\[7.6pt]
+\href{https://noah-yacowar.github.io/Portfolio-Website/}{\color{linkblue}\faGlobe\ bit.ly/noahyacowar} \ $|$ \
+\href{https://github.com/noah-yacowar}{\color{linkblue}\faGithub\ noah-yacowar} \ $|$ \
+\href{https://linkedin.com/in/noah-yacowar-0314011b5}{\color{linkblue}\faLinkedin\ noah-yacowar} \ $|$ \
+\href{mailto:nyacowar@uwaterloo.ca}{\color{linkblue}\faEnvelope\ nyacowar@uwaterloo.ca} \ $|$ \
+\href{tel:+16478706663}{\color{linkblue}\faMobile\ +1 647-870-6663}
+\end{center}
+\vspace{-10.5pt}
+\section{Skills}
+ \textbf{Programming:} Python, C, C++, C\#, Lua, Java, MATLAB, VHDL\\
+\textbf{Frameworks/Tools:} Unity, Unreal Engine, PySide, PyTorch, ROS, .NET Core, TestComplete\\
+\textbf{Hardware:} ARM Cortex-M, VxWorks, FPGA Design, EtherCAT, Oscilloscopes, VNAs, Soldering\\
+\textbf{Other:} Git, Docker, Jenkins, Linux, Android Studio, KiCad, SolidWorks, JIRA/Confluence, Microsoft Office
+
+
+\section{Work Experience}\vspace{-1.8pt}
+  
+    \job{Software Developer, Flight Software}{June 2026 – September 2026}{MDA Space - Canadarm3}
+      \begin{bullets}
+        \item{Implemented control modes for the Canadarm3 robotic arm, using \textbf{Lua} commands that drive \textbf{C++} flight software.}
+        \item{Built a code generator for the arm’s \textbf{EtherCAT} device messages, replacing hours of manual coding for each new device.}
+        \item{Restructured the flight codebase with the team, working in NASA’s \textbf{cFS} framework, \textbf{VxWorks} and \textbf{Docker}.}
+      \end{bullets}
+    \job{Software Developer, Controls}{January 2026 – April 2026}{ForceN}
+      \begin{bullets}
+        \item{Built software for a first-of-its-kind \textbf{6-DOF} force-torque sensor auto-calibrator, cutting 2-hour runs to 15 mins.}
+        \item{Designed an incremental \textbf{P controller} with load-cell force feedback to drive voice coil actuators to precise target loads.}
+        \item{Minimized overshoot and force-moment crosstalk with a motor calibration routine mapping current to force output.}
+        \item{Extended ForceN’s \textbf{Python} sensor API to a new structure, adding support for newer firmware versions.}
+      \end{bullets}
+    \job{Research Assistant}{May 2025 – August 2025}{Haas Lab - University of Waterloo}
+      \begin{bullets}
+        \item{Built a custom posture monitor using custom hardware and \textbf{Unity (C\#)}, with live and post analytics.}
+        \item{Mapped IMU-to-skeleton using \textbf{forward kinematics} and sensor-mount calibration for accurate pose reconstruction.}
+        \item{Designed and fabricated custom wearable mocap trackers including \textbf{PCB}, \textbf{C} firmware and \textbf{SolidWorks} enclosures.}
+        \item{Developed a multi-participant server displaying synchronized real-time motion, heart rate and video dashboards.}
+      \end{bullets}
+    \job{Software Developer}{September 2024 - December 2024}{EXO Insights Corp.}
+      \begin{bullets}
+        \item{Developed a \textbf{PySide} desktop app and \textbf{Unity (C\#)} android app for monitoring workers in high-risk environments.}
+        \item{Created a robust \textbf{UDP}-based audio streaming system supporting 8 real-time voice communication channels.}
+        \item{Built \textbf{Java} plugins to manage Android services, enabling data streaming while Android is in sleep mode.}
+        \item{Designed a general messaging architecture enabling dynamic client-server communication for multiple subsystems.}
+      \end{bullets}
+    \job{System Quality Assurance}{January 2024 - April 2024}{Virtek Vision International}
+      \begin{bullets}
+        \item{Led development of an automated testing system, using \textbf{Python} and \textbf{TestComplete} automation software.}
+        \item{Authored and deployed 19 automated tests, improving regression coverage and reducing testing time by \textbf{90\%}.}
+        \item{Collaborated to design test infrastructure and implement \textbf{CI/CD} workflows with \textbf{Jenkins}.}
+        \item{Led extensive manual \textbf{QA} testing on new motorized mount product, identifying and reporting \textbf{20+} major defects.}
+      \end{bullets}
+    \job{Research Assistant}{May 2023 - August 2023}{Defence Research Development Canada}
+      \begin{bullets}
+        \item{Developed a \textbf{Unity (C\#)} virtual-reality test-bed simulating military equipment to evaluate operator task performance.}
+        \item{Integrated \textbf{networked player synchronization} with Unity Netcode for multi-user interaction in real time.}
+        \item{Designed maps based on real-world locations, optimizing \textbf{LOD transitions and geometry} for efficiency.}
+      \end{bullets}
+  
+
+\vspace{-4.5pt}\section{Projects}\vspace{1.5pt}
+    
+      \proj{Zombies! (in space) - Ubisoft NEXT \ \href{https://www.youtube.com/watch?v=wuM25feewsA}{\mdseries\color{linkblue}\faYoutube\ Watch}}{January 2025}
+          \begin{bullets}
+            \item{Built a first-person 3D shooter in \textbf{C++} with a custom \textbf{3D render pipeline}, drawn only from lines and triangles.}
+            \item{Designed a \textbf{scene-based engine architecture} and \textbf{UI engine} to organize game elements and simplify development.}
+            \item{Added \textbf{lighting}, a \textbf{physics system}, a movable 3D camera and Weeping Angel enemies that only move when unseen.}
+          \end{bullets}
+    
+
+\vspace{-4.5pt}\section{Education}\vspace{-1.8pt}
+  
+    \job{BASc in Mechatronics Engineering}{September 2022 - Present}{University of Waterloo - President’s Scholarship, NSERC USRA (2025)}
+  
+
+\end{document}
